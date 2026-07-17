@@ -46,7 +46,7 @@ header{
 
     background:rgba(15,23,42,.95)
 
-    backdrop-filter:blur(8px);
+    backdrop-filter blur(8px);
 
 }
 .navbar{
@@ -1019,5 +1019,202 @@ width:100%;
 grid-template-columns:1fr;
 
 }
+
+}
+/* ==========================================
+            RESPONSIVIDADE
+========================================== */
+
+@media (max-width: 992px){
+
+    /* MENU */
+
+    .navbar{
+
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+
+    }
+
+    .menu{
+
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:18px;
+
+    }
+
+    /* HOME */
+
+    .banner{
+
+        flex-direction:column-reverse;
+        text-align:center;
+        padding:150px 30px 80px;
+
+    }
+
+    .texto{
+
+        width:100%;
+
+    }
+
+    .foto{
+
+        width:100%;
+        margin-bottom:40px;
+
+    }
+
+    .foto img{
+
+        width:280px;
+        max-width:90%;
+
+    }
+
+    .texto h1{
+
+        font-size:48px;
+        line-height:56px;
+
+    }
+
+    .texto h2{
+
+        font-size:22px;
+        line-height:34px;
+
+    }
+
+    .texto p{
+
+        font-size:17px;
+        line-height:30px;
+
+    }
+
+    .botoes{
+
+        justify-content:center;
+        flex-wrap:wrap;
+
+    }
+
+    /* SOBRE */
+
+    .sobre-container{
+
+        flex-direction:column;
+
+    }
+
+    .sobre-imagem,
+    .sobre-texto{
+
+        width:100%;
+
+    }
+
+    .sobre-cards{
+
+        flex-direction:column;
+        align-items:center;
+
+    }
+
+    .info-card{
+
+        width:100%;
+        max-width:380px;
+
+    }
+
+    /* DIFERENCIAIS */
+
+    .diferenciais-container{
+
+        flex-direction:column;
+
+    }
+
+    .diferenciais-texto,
+    .estatisticas{
+
+        width:100%;
+
+    }
+
+    /* CONTATO */
+
+    .contato-cards{
+
+        display:grid;
+        grid-template-columns:1fr;
+        gap:20px;
+
+    }
+
+    /* FOOTER */
+
+    .footer-container{
+
+        flex-direction:column;
+        text-align:center;
+
+    }
+
+    .footer-logo{
+
+        width:100%;
+
+    }
+
+}
+@media (max-width:576px){
+
+    .texto h1{
+
+        font-size:38px;
+        line-height:46px;
+
+    }
+
+    .texto h2{
+
+        font-size:19px;
+
+    }
+
+    .titulo-secao h2{
+
+        font-size:30px;
+
+    }
+
+    .servico-card,
+    .empresa-card,
+    .estatistica,
+    .contato-card{
+
+        padding:25px;
+
+    }
+
+    .timeline-conteudo{
+
+        padding:20px;
+
+    }
+
+    .botao,
+    .botao2{
+
+        width:100%;
+        text-align:center;
+
+    }
 
 }
