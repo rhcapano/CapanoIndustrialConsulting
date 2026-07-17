@@ -35,20 +35,15 @@ body{
 header{
 
     position:fixed;
-
     width:100%;
-
     top:0;
-
     left:0;
-
     z-index:999;
-
-    background:rgba(15,23,42,.95)
-
-    backdrop-filter blur(8px);
+    background:rgba(15,23,42,.95);
+    backdrop-filter: blur(8px);
 
 }
+
 .navbar{
 
     max-width:1300px;
@@ -1029,21 +1024,22 @@ grid-template-columns:1fr;
 
     /* MENU */
 
-    .navbar{
+   .navbar{
 
-        flex-direction:column;
-        gap:20px;
-        padding:20px;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
 
-    }
+}
 
-    .menu{
+   .menu{
 
-        flex-wrap:wrap;
-        justify-content:center;
-        gap:18px;
+    display:flex;
+    gap:20px;
+    flex-wrap:nowrap;
 
-    }
+}
 
     /* HOME */
 
